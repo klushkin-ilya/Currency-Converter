@@ -1,7 +1,7 @@
 # 💱 Currency Converter - Конвертер валют
 
-**Автор:** Ваше ФИО   
-**GitHub:** [https://giterse.ru/Ваш_Ник/имя_репозитория](https://giterse.ru/Ваш_Ник/имя_репозитория)
+**Автор:** Чмутов Илья Дмитриевич   
+**GitHub:** [https://giterse.ru/klushkin-ilya/Currency-Converter.git](https://giterse.ru/klushkin-ilya/Currency-Converter.git)
 
 ## 📖 Описание
 
@@ -28,10 +28,10 @@ Currency Converter — это графическое приложение на P
 
 ```bash
 # Клонировать репозиторий
-git clone https://gitverse.ru/Ваш_Ник/имя_репозитория.git
+git clone https://gitverse.ru/klushkin-ilya/Currency-Converter.git
 
 # Перейти в директорию проекта
-cd имя_репозитория
+cd Currency-Converter
 
 # Запустить программу
 python CurrencyConverter.py
